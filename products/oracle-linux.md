@@ -62,6 +62,13 @@ releases:
     latest: "6.10"
     latestReleaseDate: 2018-07-02
 
+  - releaseCycle: "5"
+    releaseDate: 2007-06-26
+    eol: 2017-06-30
+    eoes: 2020-11-30
+    latest: "5.11"
+    latestReleaseDate: 2014-09-22
+
 ---
 
 > [Oracle Linux](https://www.oracle.com/linux/) is an Open Source, free RHEL derivative developed by Oracle
